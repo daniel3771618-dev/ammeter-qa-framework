@@ -1,0 +1,165 @@
+{
+    "run_id": "dc27efc1",
+    "metadata": {
+        "ammeter_type": "entes",
+        "port": 5001,
+        "measurement_method": "Hall Effect (I = B * K)",
+        "timestamp": "2026-11-25T11:08:36.719357",
+        "sampling_parameters": {
+            "measurements_count": 20,
+            "total_duration_seconds": null,
+            "sampling_frequency_hz": 10.0
+        }
+    },
+    "statistics": {
+        "sample_count": 20,
+        "mean": 72.3024,
+        "median": 69.3115,
+        "std_dev": 40.4773,
+        "min": 7.7056,
+        "max": 155.2444,
+        "cv_percent": 55.98
+    },
+    "samples": [
+        {
+            "sample_index": 1,
+            "timestamp": "2026-11-25T11:08:34.820207",
+            "elapsed_sec": 0.0035,
+            "current_amp": 144.20122697961102,
+            "latency_ms": 2.69
+        },
+        {
+            "sample_index": 2,
+            "timestamp": "2026-11-25T11:08:34.919105",
+            "elapsed_sec": 0.1024,
+            "current_amp": 48.551919758950405,
+            "latency_ms": 2.14
+        },
+        {
+            "sample_index": 3,
+            "timestamp": "2026-11-25T11:08:35.020508",
+            "elapsed_sec": 0.2038,
+            "current_amp": 77.29175456567285,
+            "latency_ms": 2.89
+        },
+        {
+            "sample_index": 4,
+            "timestamp": "2026-11-25T11:08:35.120823",
+            "elapsed_sec": 0.3041,
+            "current_amp": 88.92355525625374,
+            "latency_ms": 3.06
+        },
+        {
+            "sample_index": 5,
+            "timestamp": "2026-11-25T11:08:35.219308",
+            "elapsed_sec": 0.4026,
+            "current_amp": 78.03583982523365,
+            "latency_ms": 2.47
+        },
+        {
+            "sample_index": 6,
+            "timestamp": "2026-11-25T11:08:35.318990",
+            "elapsed_sec": 0.5022,
+            "current_amp": 73.2056035166698,
+            "latency_ms": 2.09
+        },
+        {
+            "sample_index": 7,
+            "timestamp": "2026-11-25T11:08:35.419333",
+            "elapsed_sec": 0.6026,
+            "current_amp": 122.6705384058122,
+            "latency_ms": 2.25
+        },
+        {
+            "sample_index": 8,
+            "timestamp": "2026-11-25T11:08:35.518982",
+            "elapsed_sec": 0.7022,
+            "current_amp": 121.33936433848018,
+            "latency_ms": 2.07
+        },
+        {
+            "sample_index": 9,
+            "timestamp": "2026-11-25T11:08:35.618952",
+            "elapsed_sec": 0.8022,
+            "current_amp": 25.946229203436392,
+            "latency_ms": 2.1
+        },
+        {
+            "sample_index": 10,
+            "timestamp": "2026-11-25T11:08:35.720025",
+            "elapsed_sec": 0.9033,
+            "current_amp": 155.24440846171584,
+            "latency_ms": 3.11
+        },
+        {
+            "sample_index": 11,
+            "timestamp": "2026-11-25T11:08:35.819177",
+            "elapsed_sec": 1.0024,
+            "current_amp": 35.19809338559114,
+            "latency_ms": 1.97
+        },
+        {
+            "sample_index": 12,
+            "timestamp": "2026-11-25T11:08:35.918879",
+            "elapsed_sec": 1.1021,
+            "current_amp": 7.705608360468141,
+            "latency_ms": 1.97
+        },
+        {
+            "sample_index": 13,
+            "timestamp": "2026-11-25T11:08:36.019175",
+            "elapsed_sec": 1.2024,
+            "current_amp": 65.41731430421945,
+            "latency_ms": 2.13
+        },
+        {
+            "sample_index": 14,
+            "timestamp": "2026-11-25T11:08:36.120190",
+            "elapsed_sec": 1.3034,
+            "current_amp": 60.28152134538607,
+            "latency_ms": 2.8
+        },
+        {
+            "sample_index": 15,
+            "timestamp": "2026-11-25T11:08:36.219950",
+            "elapsed_sec": 1.4032,
+            "current_amp": 28.77372563113362,
+            "latency_ms": 2.79
+        },
+        {
+            "sample_index": 16,
+            "timestamp": "2026-11-25T11:08:36.320036",
+            "elapsed_sec": 1.5033,
+            "current_amp": 56.64029750826207,
+            "latency_ms": 3.08
+        },
+        {
+            "sample_index": 17,
+            "timestamp": "2026-11-25T11:08:36.421270",
+            "elapsed_sec": 1.6045,
+            "current_amp": 60.27089953630188,
+            "latency_ms": 3.2
+        },
+        {
+            "sample_index": 18,
+            "timestamp": "2026-11-25T11:08:36.520036",
+            "elapsed_sec": 1.7033,
+            "current_amp": 84.70994076148453,
+            "latency_ms": 3.0
+        },
+        {
+            "sample_index": 19,
+            "timestamp": "2026-11-25T11:08:36.620716",
+            "elapsed_sec": 1.804,
+            "current_amp": 21.40923574236605,
+            "latency_ms": 3.01
+        },
+        {
+            "sample_index": 20,
+            "timestamp": "2026-11-25T11:08:36.719005",
+            "elapsed_sec": 1.9023,
+            "current_amp": 90.23046106839492,
+            "latency_ms": 2.15
+        }
+    ]
+}

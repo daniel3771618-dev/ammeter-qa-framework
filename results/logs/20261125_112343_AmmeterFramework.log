@@ -1,0 +1,6 @@
+2026-11-25 11:23:45,367 [INFO] Sampling GREENLEE on port 5000 | Freq: 25.0Hz | Count: 50 | Duration: Nones
+2026-11-25 11:23:47,334 [INFO] Archived run af28778f to results/runs\greenlee_af28778f.json
+2026-11-25 11:23:47,335 [INFO] Sampling ENTES on port 5001 | Freq: 25.0Hz | Count: 50 | Duration: Nones
+2026-11-25 11:23:49,302 [INFO] Archived run 7989eb83 to results/runs\entes_7989eb83.json
+2026-11-25 11:23:49,304 [INFO] Sampling CIRCUTOR on port 5002 | Freq: 25.0Hz | Count: 50 | Duration: Nones
+2026-11-25 11:23:51,273 [INFO] Archived run 4627106c to results/runs\circutor_4627106c.json
